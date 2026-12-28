@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.blend1
+dist/
+tests/saida/
+LEIAME.md.bak
+.DS_Store
+Thumbs.db
